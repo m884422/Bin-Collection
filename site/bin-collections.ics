@@ -8,77 +8,9 @@ X-WR-CALDESC:Current and following month from Manchester City Council
 X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 BEGIN:VEVENT
-UID:mcc-bin-collection-20261106@bin-calendar.invalid
-DTSTAMP:20261130T075649Z
-LAST-MODIFIED:20261130T075649Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261106
-DTEND;VALUE=DATE:20261107
-SUMMARY:Bin Collection - Blue
-DESCRIPTION:Manchester City Council collection. Put the listed bin or bins 
- out by 07:00 on collection day. Check the council's live checker for chang
- es.
-URL:https://manchester.portal.uk.empro.verintcloudservices.com/site/myaccou
- nt/request/sr_bin_coll_day_checker
-CATEGORIES:Waste
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mcc-bin-collection-20261113@bin-calendar.invalid
-DTSTAMP:20261130T075649Z
-LAST-MODIFIED:20261130T075649Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261114
-SUMMARY:Bin Collection - Grey\, brown\, green
-DESCRIPTION:Manchester City Council collection. Put the listed bin or bins 
- out by 07:00 on collection day. Check the council's live checker for chang
- es.
-URL:https://manchester.portal.uk.empro.verintcloudservices.com/site/myaccou
- nt/request/sr_bin_coll_day_checker
-CATEGORIES:Waste
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mcc-bin-collection-20261120@bin-calendar.invalid
-DTSTAMP:20261130T075649Z
-LAST-MODIFIED:20261130T075649Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:Bin Collection - Blue
-DESCRIPTION:Manchester City Council collection. Put the listed bin or bins 
- out by 07:00 on collection day. Check the council's live checker for chang
- es.
-URL:https://manchester.portal.uk.empro.verintcloudservices.com/site/myaccou
- nt/request/sr_bin_coll_day_checker
-CATEGORIES:Waste
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mcc-bin-collection-20261127@bin-calendar.invalid
-DTSTAMP:20261130T075649Z
-LAST-MODIFIED:20261130T075649Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Bin Collection - Grey\, brown\, green
-DESCRIPTION:Manchester City Council collection. Put the listed bin or bins 
- out by 07:00 on collection day. Check the council's live checker for chang
- es.
-URL:https://manchester.portal.uk.empro.verintcloudservices.com/site/myaccou
- nt/request/sr_bin_coll_day_checker
-CATEGORIES:Waste
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mcc-bin-collection-20261204@bin-calendar.invalid
-DTSTAMP:20261130T075649Z
-LAST-MODIFIED:20261130T075649Z
+DTSTAMP:20261201T155235Z
+LAST-MODIFIED:20261201T155235Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
@@ -104,8 +36,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mcc-bin-collection-20261211@bin-calendar.invalid
-DTSTAMP:20261130T075649Z
-LAST-MODIFIED:20261130T075649Z
+DTSTAMP:20261201T155235Z
+LAST-MODIFIED:20261201T155235Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
@@ -132,8 +64,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mcc-bin-collection-20261218@bin-calendar.invalid
-DTSTAMP:20261130T075649Z
-LAST-MODIFIED:20261130T075649Z
+DTSTAMP:20261201T155235Z
+LAST-MODIFIED:20261201T155235Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
@@ -159,8 +91,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mcc-bin-collection-20261227@bin-calendar.invalid
-DTSTAMP:20261130T075649Z
-LAST-MODIFIED:20261130T075649Z
+DTSTAMP:20261201T155235Z
+LAST-MODIFIED:20261201T155235Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
@@ -183,6 +115,143 @@ BEGIN:VALARM
 TRIGGER;VALUE=DATE-TIME:20261227T070000Z
 ACTION:DISPLAY
 DESCRIPTION:Collection today: put out grey\, brown and green bins by 07:00.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mcc-bin-collection-20270102@bin-calendar.invalid
+DTSTAMP:20261201T155235Z
+LAST-MODIFIED:20261201T155235Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Bin Collection - Blue
+DESCRIPTION:Manchester City Council collection. Put the listed bin or bins 
+ out by 07:00 on collection day. Check the council's live checker for chang
+ es.
+URL:https://manchester.portal.uk.empro.verintcloudservices.com/site/myaccou
+ nt/request/sr_bin_coll_day_checker
+CATEGORIES:Waste
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER;VALUE=DATE-TIME:20270101T210000Z
+ACTION:DISPLAY
+DESCRIPTION:Put out blue bin tonight for tomorrow's collection.
+END:VALARM
+BEGIN:VALARM
+TRIGGER;VALUE=DATE-TIME:20270102T070000Z
+ACTION:DISPLAY
+DESCRIPTION:Collection today: put out blue bin by 07:00.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mcc-bin-collection-20270108@bin-calendar.invalid
+DTSTAMP:20261201T155235Z
+LAST-MODIFIED:20261201T155235Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Bin Collection - Grey\, brown\, green
+DESCRIPTION:Manchester City Council collection. Put the listed bin or bins 
+ out by 07:00 on collection day. Check the council's live checker for chang
+ es.
+URL:https://manchester.portal.uk.empro.verintcloudservices.com/site/myaccou
+ nt/request/sr_bin_coll_day_checker
+CATEGORIES:Waste
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER;VALUE=DATE-TIME:20270107T210000Z
+ACTION:DISPLAY
+DESCRIPTION:Put out grey\, brown and green bins tonight for tomorrow's coll
+ ection.
+END:VALARM
+BEGIN:VALARM
+TRIGGER;VALUE=DATE-TIME:20270108T070000Z
+ACTION:DISPLAY
+DESCRIPTION:Collection today: put out grey\, brown and green bins by 07:00.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mcc-bin-collection-20270115@bin-calendar.invalid
+DTSTAMP:20261201T155235Z
+LAST-MODIFIED:20261201T155235Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Bin Collection - Blue
+DESCRIPTION:Manchester City Council collection. Put the listed bin or bins 
+ out by 07:00 on collection day. Check the council's live checker for chang
+ es.
+URL:https://manchester.portal.uk.empro.verintcloudservices.com/site/myaccou
+ nt/request/sr_bin_coll_day_checker
+CATEGORIES:Waste
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER;VALUE=DATE-TIME:20270114T210000Z
+ACTION:DISPLAY
+DESCRIPTION:Put out blue bin tonight for tomorrow's collection.
+END:VALARM
+BEGIN:VALARM
+TRIGGER;VALUE=DATE-TIME:20270115T070000Z
+ACTION:DISPLAY
+DESCRIPTION:Collection today: put out blue bin by 07:00.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mcc-bin-collection-20270122@bin-calendar.invalid
+DTSTAMP:20261201T155235Z
+LAST-MODIFIED:20261201T155235Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Bin Collection - Grey\, brown\, green
+DESCRIPTION:Manchester City Council collection. Put the listed bin or bins 
+ out by 07:00 on collection day. Check the council's live checker for chang
+ es.
+URL:https://manchester.portal.uk.empro.verintcloudservices.com/site/myaccou
+ nt/request/sr_bin_coll_day_checker
+CATEGORIES:Waste
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER;VALUE=DATE-TIME:20270121T210000Z
+ACTION:DISPLAY
+DESCRIPTION:Put out grey\, brown and green bins tonight for tomorrow's coll
+ ection.
+END:VALARM
+BEGIN:VALARM
+TRIGGER;VALUE=DATE-TIME:20270122T070000Z
+ACTION:DISPLAY
+DESCRIPTION:Collection today: put out grey\, brown and green bins by 07:00.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mcc-bin-collection-20270129@bin-calendar.invalid
+DTSTAMP:20261201T155235Z
+LAST-MODIFIED:20261201T155235Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Bin Collection - Blue
+DESCRIPTION:Manchester City Council collection. Put the listed bin or bins 
+ out by 07:00 on collection day. Check the council's live checker for chang
+ es.
+URL:https://manchester.portal.uk.empro.verintcloudservices.com/site/myaccou
+ nt/request/sr_bin_coll_day_checker
+CATEGORIES:Waste
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER;VALUE=DATE-TIME:20270128T210000Z
+ACTION:DISPLAY
+DESCRIPTION:Put out blue bin tonight for tomorrow's collection.
+END:VALARM
+BEGIN:VALARM
+TRIGGER;VALUE=DATE-TIME:20270129T070000Z
+ACTION:DISPLAY
+DESCRIPTION:Collection today: put out blue bin by 07:00.
 END:VALARM
 END:VEVENT
 END:VCALENDAR
